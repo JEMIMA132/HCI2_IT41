@@ -3,6 +3,9 @@
     min-height: 100vh;
     display: flex;
     flex-direction: column;
+    overflow-x: hidden;
+    width: 100%;
+    max-width: 100vw;
     
     .signup-main {
         flex: 1;
@@ -13,11 +16,18 @@
         justify-content: center;
         padding: 4rem 2rem;
         min-height: calc(100vh - 160px); // Account for header and footer
+        width: 100%;
+        max-width: 100vw;
+        overflow-x: hidden;
+        box-sizing: border-box;
         
         .signup-header {
             text-align: center;
             margin-bottom: 2.5rem;
             width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            box-sizing: border-box;
             
             .welcome-title {
                 font-family: 'Cabin', sans-serif;
@@ -32,6 +42,9 @@
                 gap: 0.25rem;
                 text-align: center;
                 width: 100%;
+                max-width: 100%;
+                word-wrap: break-word;
+                overflow-wrap: break-word;
                 
                 .welcome-text {
                     color: #004AAD;
@@ -67,6 +80,8 @@
             max-width: 400px;
             width: 100%;
             margin: 0 auto;
+            box-sizing: border-box;
+            overflow-x: hidden;
             
             .form-group {
                 margin-bottom: 1.5rem;
@@ -82,6 +97,8 @@
                     transition: all 0.3s ease;
                     background: #ffffff;
                     height: 48px;
+                    box-sizing: border-box;
+                    max-width: 100%;
                     
                     &:focus {
                         outline: none;
@@ -192,19 +209,31 @@
 
 @media (max-width: 768px) {
     .signup-page {
+        overflow-x: hidden;
+        max-width: 100vw;
+
         .signup-main {
             padding: 2rem 1rem;
             min-height: calc(100vh - 140px);
+            overflow-x: hidden;
+            max-width: 100vw;
             
             .signup-header {
                 margin-bottom: 2rem;
                 width: 100%;
+                max-width: 100%;
+                padding: 0 0.5rem;
+                overflow-x: hidden;
                 
                 .welcome-title {
                     font-size: 1.8rem;
                     width: 100%;
+                    max-width: 100%;
                     flex-direction: column;
                     gap: 0.5rem;
+                    line-height: 1.2;
+                    word-wrap: break-word;
+                    overflow-wrap: break-word;
                     
                     .pawshome-icon {
                         height: 2rem;
@@ -215,30 +244,45 @@
                 
                 .signup-subtitle {
                     font-size: 1rem;
+                    margin-top: 0.5rem;
                 }
             }
             
             .signup-form {
-                max-width: 350px;
+                max-width: 380px;
+                width: 100%;
                 
                 .form-group {
                     margin-bottom: 1.25rem;
                     
                     .form-input {
-                        padding: 0.5rem 0.875rem;
+                        padding: 0.625rem 1rem;
                         font-size: 0.95rem;
-                        height: 44px;
+                        height: 48px;
+                        border-radius: 8px;
+                    }
+
+                    &.password-group {
+                        .password-input {
+                            padding-right: 3rem;
+                        }
+
+                        .password-toggle {
+                            right: 1rem;
+                        }
                     }
                 }
                 
                 .signup-button {
-                    padding: 0.75rem 1.25rem;
+                    padding: 0.8rem 1.5rem;
                     font-size: 0.95rem;
                     margin-bottom: 1.25rem;
+                    height: 48px;
                 }
                 
                 .login-link {
                     font-size: 0.9rem;
+                    line-height: 1.4;
                 }
             }
         }
@@ -247,50 +291,76 @@
 
 @media (max-width: 480px) {
     .signup-page {
+        overflow-x: hidden;
+        max-width: 100vw;
+
         .signup-main {
-            padding: 1.5rem 1rem;
+            padding: 1.5rem 0.75rem;
+            min-height: calc(100vh - 120px);
+            overflow-x: hidden;
+            max-width: 100vw;
             
             .signup-header {
                 width: 100%;
+                margin-bottom: 1.75rem;
+                padding: 0 0.25rem;
                 
                 .welcome-title {
                     font-size: 1.6rem;
                     width: 100%;
                     flex-direction: column;
-                    gap: 0.5rem;
+                    gap: 0.4rem;
+                    line-height: 1.15;
                     
                     .pawshome-icon {
                         height: 1.8rem;
                         margin-left: 0;
-                        margin-top: 0.25rem;
+                        margin-top: 0.2rem;
                     }
                 }
                 
                 .signup-subtitle {
                     font-size: 0.95rem;
+                    margin-top: 0.4rem;
                 }
             }
             
             .signup-form {
-                max-width: 320px;
+                max-width: 340px;
+                width: 100%;
                 
                 .form-group {
-                    margin-bottom: 1rem;
+                    margin-bottom: 1.125rem;
                     
                     .form-input {
-                        padding: 0.45rem 0.8rem;
+                        padding: 0.6rem 0.875rem;
                         font-size: 0.9rem;
-                        height: 40px;
+                        height: 44px;
+                        border-radius: 8px;
+                    }
+
+                    &.password-group {
+                        .password-input {
+                            padding-right: 2.75rem;
+                        }
+
+                        .password-toggle {
+                            right: 0.875rem;
+                            padding: 0.2rem;
+                        }
                     }
                 }
                 
                 .signup-button {
-                    padding: 0.7rem 1rem;
+                    padding: 0.75rem 1.25rem;
                     font-size: 0.9rem;
+                    height: 44px;
+                    margin-bottom: 1.125rem;
                 }
                 
                 .login-link {
                     font-size: 0.85rem;
+                    line-height: 1.3;
                 }
             }
         }
@@ -299,45 +369,77 @@
 
 @media (max-width: 360px) {
     .signup-page {
+        overflow-x: hidden;
+        max-width: 100vw;
+
         .signup-main {
             padding: 1rem 0.5rem;
+            min-height: calc(100vh - 110px);
+            overflow-x: hidden;
+            max-width: 100vw;
             
             .signup-header {
                 margin-bottom: 1.5rem;
+                padding: 0;
                 
                 .welcome-title {
                     font-size: 1.4rem;
+                    gap: 0.3rem;
+                    line-height: 1.1;
                     
                     .pawshome-icon {
                         height: 1.5rem;
+                        margin-top: 0.15rem;
                     }
                 }
                 
                 .signup-subtitle {
                     font-size: 0.9rem;
+                    margin-top: 0.3rem;
                 }
             }
             
             .signup-form {
                 max-width: 300px;
+                width: 100%;
                 
                 .form-group {
-                    margin-bottom: 0.875rem;
+                    margin-bottom: 1rem;
                     
                     .form-input {
-                        padding: 0.4rem 0.75rem;
+                        padding: 0.55rem 0.75rem;
                         font-size: 0.85rem;
-                        height: 38px;
+                        height: 40px;
+                        border-radius: 6px;
+                    }
+
+                    &.password-group {
+                        .password-input {
+                            padding-right: 2.5rem;
+                        }
+
+                        .password-toggle {
+                            right: 0.75rem;
+                            padding: 0.15rem;
+
+                            svg {
+                                width: 18px;
+                                height: 18px;
+                            }
+                        }
                     }
                 }
                 
                 .signup-button {
-                    padding: 0.65rem 0.875rem;
+                    padding: 0.7rem 1rem;
                     font-size: 0.85rem;
+                    height: 40px;
+                    margin-bottom: 1rem;
                 }
                 
                 .login-link {
                     font-size: 0.8rem;
+                    line-height: 1.25;
                 }
             }
         }

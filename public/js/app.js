@@ -31941,6 +31941,35 @@ var defaultAttributes = {
 
 /***/ }),
 
+/***/ "./node_modules/lucide-react/dist/esm/icons/arrow-right.mjs":
+/*!******************************************************************!*\
+  !*** ./node_modules/lucide-react/dist/esm/icons/arrow-right.mjs ***!
+  \******************************************************************/
+/***/ ((__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (/* binding */ ArrowRight)
+/* harmony export */ });
+/* harmony import */ var _createLucideIcon_mjs__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../createLucideIcon.mjs */ "./node_modules/lucide-react/dist/esm/createLucideIcon.mjs");
+/**
+ * lucide-react v0.0.1 - ISC
+ */
+
+
+
+const ArrowRight = (0,_createLucideIcon_mjs__WEBPACK_IMPORTED_MODULE_0__["default"])("ArrowRight", [
+  ["path", { d: "M5 12h14", key: "1ays0h" }],
+  ["path", { d: "m12 5 7 7-7 7", key: "xquz4c" }]
+]);
+
+
+//# sourceMappingURL=arrow-right.mjs.map
+
+
+/***/ }),
+
 /***/ "./node_modules/lucide-react/dist/esm/icons/chevron-down.mjs":
 /*!*******************************************************************!*\
   !*** ./node_modules/lucide-react/dist/esm/icons/chevron-down.mjs ***!
@@ -66594,6 +66623,36 @@ __webpack_require__.r(__webpack_exports__);
 
 /***/ }),
 
+/***/ "./resources/Img/cat3.jpeg":
+/*!*********************************!*\
+  !*** ./resources/Img/cat3.jpeg ***!
+  \*********************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = ("/images/cat3.jpeg?110384cd882bcc20ae81f2caee05f8c0");
+
+/***/ }),
+
+/***/ "./resources/Img/cat4.jpg":
+/*!********************************!*\
+  !*** ./resources/Img/cat4.jpg ***!
+  \********************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = ("/images/cat4.jpg?4e6f9783f52dfeabfaf7a2757c9ae15f");
+
+/***/ }),
+
 /***/ "./resources/Img/catdog.svg":
 /*!**********************************!*\
   !*** ./resources/Img/catdog.svg ***!
@@ -66666,6 +66725,36 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = ("/images/dog2.svg?aded6946bec9115c14ce5fe77248f453");
+
+/***/ }),
+
+/***/ "./resources/Img/dog3.jpg":
+/*!********************************!*\
+  !*** ./resources/Img/dog3.jpg ***!
+  \********************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = ("/images/dog3.jpg?acef7a574f1401bdc49b461f9dfa9aad");
+
+/***/ }),
+
+/***/ "./resources/Img/dog4.jpg":
+/*!********************************!*\
+  !*** ./resources/Img/dog4.jpg ***!
+  \********************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = ("/images/dog4.jpg?ec633ef4c73cbbbf132ee9c4c7826340");
 
 /***/ }),
 
@@ -67453,14 +67542,29 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
-/* harmony import */ var lucide_react__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! lucide-react */ "./node_modules/lucide-react/dist/esm/icons/heart.mjs");
-/* harmony import */ var _Img_dogicon_svg__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../../../Img/dogicon.svg */ "./resources/Img/dogicon.svg");
-/* harmony import */ var _Img_caticon_svg__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../../../Img/caticon.svg */ "./resources/Img/caticon.svg");
-/* harmony import */ var _Img_dog1_svg__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../../../Img/dog1.svg */ "./resources/Img/dog1.svg");
-/* harmony import */ var _Img_dog2_svg__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../../../Img/dog2.svg */ "./resources/Img/dog2.svg");
-/* harmony import */ var _Img_cat1_svg__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../../../Img/cat1.svg */ "./resources/Img/cat1.svg");
-/* harmony import */ var _Img_cat2_svg__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../../../Img/cat2.svg */ "./resources/Img/cat2.svg");
-/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
+/* harmony import */ var lucide_react__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! lucide-react */ "./node_modules/lucide-react/dist/esm/icons/arrow-right.mjs");
+/* harmony import */ var lucide_react__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! lucide-react */ "./node_modules/lucide-react/dist/esm/icons/heart.mjs");
+/* harmony import */ var _Img_dogicon_svg__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../../../Img/dogicon.svg */ "./resources/Img/dogicon.svg");
+/* harmony import */ var _Img_caticon_svg__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../../../Img/caticon.svg */ "./resources/Img/caticon.svg");
+/* harmony import */ var _Img_dog1_svg__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../../../Img/dog1.svg */ "./resources/Img/dog1.svg");
+/* harmony import */ var _Img_dog2_svg__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../../../Img/dog2.svg */ "./resources/Img/dog2.svg");
+/* harmony import */ var _Img_cat1_svg__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../../../Img/cat1.svg */ "./resources/Img/cat1.svg");
+/* harmony import */ var _Img_cat2_svg__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ../../../Img/cat2.svg */ "./resources/Img/cat2.svg");
+/* harmony import */ var _Img_dog3_jpg__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ../../../Img/dog3.jpg */ "./resources/Img/dog3.jpg");
+/* harmony import */ var _Img_dog4_jpg__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ../../../Img/dog4.jpg */ "./resources/Img/dog4.jpg");
+/* harmony import */ var _Img_cat3_jpeg__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ../../../Img/cat3.jpeg */ "./resources/Img/cat3.jpeg");
+/* harmony import */ var _Img_cat4_jpg__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ../../../Img/cat4.jpg */ "./resources/Img/cat4.jpg");
+/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
+function _slicedToArray(r, e) { return _arrayWithHoles(r) || _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) return _arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return "Object" === t && r.constructor && (t = r.constructor.name), "Map" === t || "Set" === t ? Array.from(r) : "Arguments" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? _arrayLikeToArray(r, a) : void 0; } }
+function _arrayLikeToArray(r, a) { (null == a || a > r.length) && (a = r.length); for (var e = 0, n = Array(a); e < a; e++) n[e] = r[e]; return n; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(r) { if (Array.isArray(r)) return r; }
+
+
+
+
 
 
 
@@ -67471,13 +67575,17 @@ __webpack_require__.r(__webpack_exports__);
 
 
 var Features = function Features() {
+  var _useState = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
+    _useState2 = _slicedToArray(_useState, 2),
+    showMore = _useState2[0],
+    setShowMore = _useState2[1];
   var pets = [{
     id: 1,
     name: "Tung Tung",
     type: "DOG",
     age: "1 year old",
     gender: "Male",
-    image: _Img_dog1_svg__WEBPACK_IMPORTED_MODULE_4__["default"],
+    image: _Img_dog1_svg__WEBPACK_IMPORTED_MODULE_5__["default"],
     liked: false
   }, {
     id: 2,
@@ -67485,7 +67593,7 @@ var Features = function Features() {
     type: "DOG",
     age: "1 year old",
     gender: "Female",
-    image: _Img_dog2_svg__WEBPACK_IMPORTED_MODULE_5__["default"],
+    image: _Img_dog2_svg__WEBPACK_IMPORTED_MODULE_6__["default"],
     liked: false
   }, {
     id: 3,
@@ -67493,7 +67601,7 @@ var Features = function Features() {
     type: "CAT",
     age: "1 month old",
     gender: "Female",
-    image: _Img_cat1_svg__WEBPACK_IMPORTED_MODULE_6__["default"],
+    image: _Img_cat1_svg__WEBPACK_IMPORTED_MODULE_7__["default"],
     liked: false
   }, {
     id: 4,
@@ -67501,83 +67609,131 @@ var Features = function Features() {
     type: "CAT",
     age: "1 year old",
     gender: "Male",
-    image: _Img_cat2_svg__WEBPACK_IMPORTED_MODULE_7__["default"],
+    image: _Img_cat2_svg__WEBPACK_IMPORTED_MODULE_8__["default"],
+    liked: false
+  }, {
+    id: 5,
+    name: "Chimpanzini",
+    type: "DOG",
+    age: "2 years old",
+    gender: "Male",
+    image: _Img_dog3_jpg__WEBPACK_IMPORTED_MODULE_9__["default"],
+    liked: false
+  }, {
+    id: 6,
+    name: "Bananini",
+    type: "DOG",
+    age: "1.5 years old",
+    gender: "Female",
+    image: _Img_dog4_jpg__WEBPACK_IMPORTED_MODULE_10__["default"],
+    liked: false
+  }, {
+    id: 7,
+    name: "Cappuccino",
+    type: "CAT",
+    age: "6 months old",
+    gender: "Male",
+    image: _Img_cat3_jpeg__WEBPACK_IMPORTED_MODULE_11__["default"],
+    liked: false
+  }, {
+    id: 8,
+    name: "Assassino",
+    type: "CAT",
+    age: "3 years old",
+    gender: "Female",
+    image: _Img_cat4_jpg__WEBPACK_IMPORTED_MODULE_12__["default"],
     liked: false
   }];
-  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("section", {
+  var displayedPets = showMore ? pets : pets.slice(0, 4);
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("section", {
     className: "features",
-    children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
+    children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("div", {
       className: "features-container",
-      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("div", {
         className: "features-header",
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("h2", {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("h2", {
           className: "features-title",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("span", {
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("span", {
             className: "title-black",
             children: "Meet Our"
-          }), ' ', /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("span", {
+          }), ' ', /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("span", {
             className: "title-blue",
             children: "Adorable"
-          }), ' ', /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("span", {
+          }), ' ', /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("span", {
             className: "title-red",
             children: "Pets"
           })]
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("p", {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("p", {
           className: "features-subtitle",
           children: "These loving animals are waiting for their forever homes. Could one of them be your perfect companion?"
         })]
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("div", {
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("div", {
         className: "pet-cards-grid",
-        children: pets.map(function (pet) {
-          return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
+        children: displayedPets.map(function (pet, index) {
+          return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("div", {
             className: "pet-card",
-            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("div", {
               className: "pet-image-container",
-              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("img", {
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("img", {
                 src: pet.image,
                 alt: "".concat(pet.name, " - ").concat(pet.type),
                 className: "pet-image"
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("button", {
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("button", {
                 className: "favorite-btn",
-                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)(lucide_react__WEBPACK_IMPORTED_MODULE_1__["default"], {
+                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(lucide_react__WEBPACK_IMPORTED_MODULE_2__["default"], {
                   size: 20,
                   className: "heart-icon"
                 })
               })]
-            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("div", {
               className: "pet-info",
-              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("div", {
                 className: "pet-header",
-                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("h3", {
+                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("h3", {
                   className: "pet-name",
                   children: [pet.name, " (", pet.type, ")"]
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("img", {
-                  src: pet.type === 'DOG' ? _Img_dogicon_svg__WEBPACK_IMPORTED_MODULE_2__["default"] : _Img_caticon_svg__WEBPACK_IMPORTED_MODULE_3__["default"],
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("img", {
+                  src: pet.type === 'DOG' ? _Img_dogicon_svg__WEBPACK_IMPORTED_MODULE_3__["default"] : _Img_caticon_svg__WEBPACK_IMPORTED_MODULE_4__["default"],
                   alt: "".concat(pet.type, " icon"),
                   className: "gender-icon"
                 })]
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsxs)("div", {
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("div", {
                 className: "pet-details",
-                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("span", {
+                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("span", {
                   className: "pet-age",
                   children: pet.age
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("span", {
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("span", {
                   className: "pet-gender",
                   children: pet.gender
                 })]
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("button", {
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("button", {
                 className: "adopt-btn",
                 children: "Adopt Me!"
               })]
             })]
           }, pet.id);
         })
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("div", {
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("div", {
         className: "show-more-container",
-        children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_8__.jsx)("button", {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("button", {
           className: "show-more-btn",
-          children: "Show More..."
-        })
+          onClick: function onClick() {
+            return setShowMore(!showMore);
+          },
+          children: showMore ? 'Show Less' : 'Show More...'
+        }), showMore && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("button", {
+          className: "show-all-btn",
+          onClick: function onClick() {
+            // TODO: Navigate to all pets page - implement later
+            console.log('Navigate to all pets page');
+          },
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("span", {
+            children: "Show All"
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(lucide_react__WEBPACK_IMPORTED_MODULE_1__["default"], {
+            size: 16,
+            className: "arrow-icon"
+          })]
+        })]
       })]
     })
   });
