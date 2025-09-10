@@ -1,0 +1,255 @@
+// Footer Styles
+.footer {
+    background: #E8E4D9;
+    padding: 3rem 0 2rem;
+    
+    .footer-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 2rem;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        gap: 3rem;
+        align-items: start;
+    }
+    
+    // Left Section - Logo and Address
+    .footer-left {
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 1.5rem;
+            
+            .logo-image {
+                height: 40px;
+                width: auto;
+            }
+            
+        }
+        
+        .footer-address {
+            p {
+                font-size: 0.95rem;
+                color: #004AAD;
+                line-height: 1.5;
+                margin: 0;
+                font-weight: 400;
+            }
+        }
+    }
+    
+    // Center Section - Navigation
+    .footer-center {
+        .footer-section {
+            .footer-title {
+                font-family: 'Source Serif Pro', serif;
+                font-size: 1rem;
+                font-weight: 700;
+                color: #004AAD;
+                margin-bottom: 1.25rem;
+                letter-spacing: 0.5px;
+                text-transform: uppercase;
+            }
+            
+            .footer-links {
+                list-style: none;
+                padding: 0;
+                margin: 0;
+                
+                li {
+                    margin-bottom: 0.75rem;
+                    
+                    .footer-link {
+                        text-decoration: none;
+                        color: #004AAD;
+                        font-size: 0.95rem;
+                        font-weight: 400;
+                        transition: color 0.3s ease;
+                        
+                        &:hover {
+                            color: #0056cc;
+                            text-decoration: underline;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    
+    // Center Right Section - Contact
+    .footer-center-right {
+        .footer-section {
+            .footer-title {
+                font-family: 'Source Serif Pro', serif;
+                font-size: 1rem;
+                font-weight: 700;
+                color: #004AAD;
+                margin-bottom: 1.25rem;
+                letter-spacing: 0.5px;
+                text-transform: uppercase;
+            }
+            
+            .footer-contact {
+                .contact-email,
+                .contact-phone {
+                    font-size: 0.95rem;
+                    color: #004AAD;
+                    margin: 0 0 0.75rem 0;
+                    line-height: 1.4;
+                    font-weight: 400;
+                }
+            }
+        }
+    }
+    
+    // Right Section - Social Media
+    .footer-right {
+        .footer-section {
+            .footer-title {
+                font-family: 'Source Serif Pro', serif;
+                font-size: 1rem;
+                font-weight: 700;
+                color: #004AAD;
+                margin-bottom: 1.25rem;
+                letter-spacing: 0.5px;
+                text-transform: uppercase;
+            }
+            
+            .footer-social {
+                display: flex;
+                gap: 1rem;
+                
+                .social-link {
+                    display: inline-flex;
+                    align-items: center;
+                    justify-content: center;
+                    width: 40px;
+                    height: 40px;
+                    border-radius: 8px;
+                    transition: all 0.3s ease;
+                    text-decoration: none;
+                    background: #004AAD;
+                    color: white;
+                    
+                    svg {
+                        width: 20px;
+                        height: 20px;
+                        transition: transform 0.3s ease;
+                    }
+                    
+                    &:hover {
+                        background: #0056cc;
+                        transform: translateY(-2px);
+                        box-shadow: 0 4px 12px rgba(0, 74, 173, 0.3);
+                        
+                        svg {
+                            transform: scale(1.1);
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+// Responsive Design
+@media (max-width: 1024px) {
+    .footer {
+        .footer-container {
+            gap: 2rem;
+            padding: 0 1.5rem;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .footer {
+        padding: 2.5rem 0 1.5rem;
+        
+        .footer-container {
+            grid-template-columns: 1fr;
+            gap: 2.5rem;
+            padding: 0 1rem;
+            text-align: center;
+        }
+        
+        .footer-left {
+            .footer-logo {
+                justify-content: center;
+                margin-bottom: 1rem;
+                
+                .logo-image {
+                    height: 35px;
+                }
+            }
+        }
+        
+        .footer-center,
+        .footer-center-right,
+        .footer-right {
+            .footer-section {
+                .footer-title {
+                    font-size: 0.95rem;
+                    margin-bottom: 1rem;
+                }
+            }
+        }
+        
+        .footer-right {
+            .footer-section {
+                .footer-social {
+                    justify-content: center;
+                    
+                    .social-link {
+                        width: 44px;
+                        height: 44px;
+                        
+                        svg {
+                            width: 22px;
+                            height: 22px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 480px) {
+    .footer {
+        padding: 2rem 0 1rem;
+        
+        .footer-container {
+            gap: 2rem;
+        }
+        
+        .footer-left {
+            .footer-logo {
+                .logo-image {
+                    height: 32px;
+                }
+            }
+            
+            .footer-address p {
+                font-size: 0.9rem;
+            }
+        }
+        
+        .footer-center,
+        .footer-center-right,
+        .footer-right {
+            .footer-section {
+                .footer-title {
+                    font-size: 0.9rem;
+                }
+                
+                .footer-links li .footer-link,
+                .contact-email,
+                .contact-phone {
+                    font-size: 0.9rem;
+                }
+            }
+        }
+    }
+}

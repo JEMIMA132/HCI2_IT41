@@ -1,0 +1,243 @@
+// Header Styles
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+
+    .header-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 2rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 70px;
+    }
+
+    // Brand/Logo Section
+    .header-brand {
+        .brand-link {
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            
+            .brand-text {
+                font-size: 1.8rem;
+                font-weight: 700;
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                background-clip: text;
+                letter-spacing: -0.5px;
+            }
+        }
+    }
+
+    // Navigation Menu
+    .header-nav {
+        .nav-list {
+            display: flex;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            gap: 2rem;
+
+            .nav-item {
+                .nav-link {
+                    text-decoration: none;
+                    color: #4a5568;
+                    font-weight: 500;
+                    font-size: 1rem;
+                    position: relative;
+                    padding: 0.5rem 0;
+                    transition: color 0.3s ease;
+
+                    &:hover {
+                        color: #667eea;
+                    }
+
+                    &::after {
+                        content: '';
+                        position: absolute;
+                        bottom: 0;
+                        left: 0;
+                        width: 0;
+                        height: 2px;
+                        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                        transition: width 0.3s ease;
+                    }
+
+                    &:hover::after {
+                        width: 100%;
+                    }
+                }
+            }
+        }
+    }
+
+    // Auth Buttons
+    .header-auth {
+        display: flex;
+        gap: 1rem;
+        align-items: center;
+
+        .auth-btn {
+            text-decoration: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+
+            &.login-btn {
+                color: #667eea;
+                border-color: #667eea;
+                background: transparent;
+
+                &:hover {
+                    background: #667eea;
+                    color: white;
+                    transform: translateY(-2px);
+                    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+                }
+            }
+
+            &.signup-btn {
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                color: white;
+                box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+
+                &:hover {
+                    transform: translateY(-2px);
+                    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+                }
+            }
+        }
+    }
+
+    // Mobile Toggle Button
+    .mobile-toggle {
+        display: none;
+        flex-direction: column;
+        background: none;
+        border: none;
+        cursor: pointer;
+        padding: 0.5rem;
+        gap: 4px;
+        transition: transform 0.3s ease;
+
+        .toggle-line {
+            width: 25px;
+            height: 3px;
+            background: #4a5568;
+            transition: all 0.3s ease;
+            border-radius: 2px;
+        }
+
+        &.toggle-open {
+            .toggle-line {
+                &:nth-child(1) {
+                    transform: rotate(45deg) translate(6px, 6px);
+                }
+                &:nth-child(2) {
+                    opacity: 0;
+                }
+                &:nth-child(3) {
+                    transform: rotate(-45deg) translate(6px, -6px);
+                }
+            }
+        }
+    }
+}
+
+// Responsive Design
+@media (max-width: 768px) {
+    .header {
+        .header-container {
+            padding: 0 1rem;
+        }
+
+        .header-nav {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+            border-top: 1px solid rgba(0, 0, 0, 0.1);
+            transform: translateY(-100%);
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+
+            &.nav-open {
+                transform: translateY(0);
+                opacity: 1;
+                visibility: visible;
+            }
+
+            .nav-list {
+                flex-direction: column;
+                gap: 0;
+                padding: 1rem 2rem;
+
+                .nav-item {
+                    .nav-link {
+                        display: block;
+                        padding: 1rem 0;
+                        border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+                        font-size: 1.1rem;
+
+                        &::after {
+                            display: none;
+                        }
+                    }
+
+                    &:last-child .nav-link {
+                        border-bottom: none;
+                    }
+                }
+            }
+        }
+
+        .header-auth {
+            gap: 0.5rem;
+
+            .auth-btn {
+                padding: 0.6rem 1.2rem;
+                font-size: 0.8rem;
+            }
+        }
+
+        .mobile-toggle {
+            display: flex;
+        }
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        .header-container {
+            height: 60px;
+        }
+
+        .header-brand {
+            .brand-text {
+                font-size: 1.5rem;
+            }
+        }
+
+        .header-auth {
+            .auth-btn {
+                padding: 0.5rem 1rem;
+                font-size: 0.75rem;
+            }
+        }
+    }
+}

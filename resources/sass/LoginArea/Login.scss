@@ -1,0 +1,345 @@
+// Login Page Styles
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    
+        .login-main {
+        flex: 1;
+        background: #ffffff;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 4rem 2rem;
+        min-height: calc(100vh - 160px); // Account for header and footer
+        
+        .login-header {
+            text-align: center;
+            margin-bottom: 2.5rem;
+            width: 100%;
+            
+            .welcome-title {
+                font-family: 'Cabin', sans-serif;
+                font-size: 2.2rem;
+                font-weight: 700;
+                line-height: 1.2;
+                margin-bottom: 0.75rem;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 0.25rem;
+                text-align: center;
+                width: 100%;
+                
+                .welcome-text {
+                    color: #004AAD;
+                }
+                
+                .paws-text {
+                    color: #FF5757;
+                }
+                
+                .home-text {
+                    color: #38B6FF;
+                }
+                
+                .pawshome-icon {
+                    height: 2.5rem;
+                    width: auto;
+                    margin-left: 0.25rem;
+                }
+            }
+            
+            .login-subtitle {
+                font-family: 'Cabin', sans-serif;
+                font-size: 1.1rem;
+                color: #004AAD;
+                font-weight: 500;
+                margin: 0;
+                text-align: center;
+                width: 100%;
+            }
+        }
+        
+        .login-form {
+            max-width: 400px;
+            width: 100%;
+            margin: 0 auto;
+            
+            .form-group {
+                margin-bottom: 1.5rem;
+                position: relative;
+                
+                .form-input {
+                    width: 100%;
+                    padding: 0.625rem 1rem;
+                    border: 1px solid #E1E5E9;
+                    border-radius: 8px;
+                    font-size: 1rem;
+                    font-family: 'Cabin', sans-serif;
+                    transition: all 0.3s ease;
+                    background: #ffffff;
+                    height: 48px;
+                    
+                    &:focus {
+                        outline: none;
+                        border-color: #004AAD;
+                        box-shadow: 0 0 0 3px rgba(0, 74, 173, 0.1);
+                    }
+                    
+                    &::placeholder {
+                        color: #9CA3AF;
+                        font-weight: 400;
+                    }
+                }
+                
+                &.password-group {
+                    .password-input {
+                        padding-right: 3rem;
+                    }
+                    
+                    .password-toggle {
+                        position: absolute;
+                        right: 0.75rem;
+                        top: 50%;
+                        transform: translateY(-50%);
+                        background: none;
+                        border: none;
+                        cursor: pointer;
+                        color: #6B7280;
+                        padding: 0.25rem;
+                        border-radius: 4px;
+                        transition: color 0.3s ease;
+                        
+                        &:hover {
+                            color: #004AAD;
+                        }
+                        
+                        &:focus {
+                            outline: none;
+                            color: #004AAD;
+                        }
+                    }
+                }
+            }
+            
+            .login-button {
+                width: 100%;
+                background: #004AAD;
+                color: white;
+                border: none;
+                border-radius: 8px;
+                padding: 0.875rem 1.5rem;
+                font-size: 1rem;
+                font-weight: 600;
+                font-family: 'Cabin', sans-serif;
+                cursor: pointer;
+                transition: all 0.3s ease;
+                margin-bottom: 1.5rem;
+                
+                &:hover {
+                    background: #0056cc;
+                    transform: translateY(-1px);
+                    box-shadow: 0 4px 12px rgba(0, 74, 173, 0.3);
+                }
+                
+                &:active {
+                    transform: translateY(0);
+                }
+                
+                &:focus {
+                    outline: none;
+                    box-shadow: 0 0 0 3px rgba(0, 74, 173, 0.2);
+                }
+            }
+            
+            .signup-link {
+                text-align: center;
+                font-family: 'Cabin', sans-serif;
+                font-size: 0.95rem;
+                color: #6B7280;
+                
+                .signup-link-text {
+                    color: #004AAD;
+                    text-decoration: none;
+                    font-weight: 600;
+                    transition: color 0.3s ease;
+                    
+                    &:hover {
+                        color: #0056cc;
+                        text-decoration: underline;
+                    }
+                }
+            }
+        }
+    }
+}
+
+// Responsive Design
+@media (max-width: 1024px) {
+    .login-page {
+        .login-main {
+            padding: 3rem 1.5rem;
+            
+            .login-form {
+                max-width: 380px;
+            }
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .login-page {
+        .login-main {
+            padding: 2rem 1rem;
+            min-height: calc(100vh - 140px);
+            
+            .login-header {
+                margin-bottom: 2rem;
+                width: 100%;
+                
+                .welcome-title {
+                    font-size: 1.8rem;
+                    width: 100%;
+                    flex-direction: column;
+                    gap: 0.5rem;
+                    
+                    .pawshome-icon {
+                        height: 2rem;
+                        margin-left: 0;
+                        margin-top: 0.25rem;
+                    }
+                }
+                
+                .login-subtitle {
+                    font-size: 1rem;
+                }
+            }
+            
+            .login-form {
+                max-width: 350px;
+                
+                .form-group {
+                    margin-bottom: 1.25rem;
+                    
+                    .form-input {
+                        padding: 0.5rem 0.875rem;
+                        font-size: 0.95rem;
+                        height: 44px;
+                    }
+                }
+                
+                .login-button {
+                    padding: 0.75rem 1.25rem;
+                    font-size: 0.95rem;
+                    margin-bottom: 1.25rem;
+                }
+                
+                .signup-link {
+                    font-size: 0.9rem;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 480px) {
+    .login-page {
+        .login-main {
+            padding: 1.5rem 1rem;
+            
+            .login-header {
+                width: 100%;
+                
+                .welcome-title {
+                    font-size: 1.6rem;
+                    width: 100%;
+                    flex-direction: column;
+                    gap: 0.5rem;
+                    
+                    .pawshome-icon {
+                        height: 1.8rem;
+                        margin-left: 0;
+                        margin-top: 0.25rem;
+                    }
+                }
+                
+                .login-subtitle {
+                    font-size: 0.95rem;
+                }
+            }
+            
+            .login-form {
+                max-width: 320px;
+                
+                .form-group {
+                    margin-bottom: 1rem;
+                    
+                    .form-input {
+                        padding: 0.45rem 0.8rem;
+                        font-size: 0.9rem;
+                        height: 40px;
+                    }
+                }
+                
+                .login-button {
+                    padding: 0.7rem 1rem;
+                    font-size: 0.9rem;
+                }
+                
+                .signup-link {
+                    font-size: 0.85rem;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 360px) {
+    .login-page {
+        .login-main {
+            padding: 1rem 0.5rem;
+            
+            .login-header {
+                margin-bottom: 1.5rem;
+                
+                .welcome-title {
+                    font-size: 1.4rem;
+                    
+                    .pawshome-icon {
+                        height: 1.5rem;
+                    }
+                }
+                
+                .login-subtitle {
+                    font-size: 0.9rem;
+                }
+            }
+            
+            .login-form {
+                max-width: 300px;
+                
+                .form-group {
+                    margin-bottom: 0.875rem;
+                    
+                    .form-input {
+                        padding: 0.4rem 0.75rem;
+                        font-size: 0.85rem;
+                        height: 38px;
+                    }
+                }
+                
+                .login-button {
+                    padding: 0.65rem 0.875rem;
+                    font-size: 0.85rem;
+                }
+                
+                .signup-link {
+                    font-size: 0.8rem;
+                }
+            }
+        }
+    }
+}

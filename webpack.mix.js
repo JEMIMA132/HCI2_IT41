@@ -13,4 +13,25 @@ const mix = require('laravel-mix');
 
 mix.js('resources/js/app.js', 'public/js')
     .react()
-    .sass('resources/sass/app.scss', 'public/css');
+    .sass('resources/sass/app.scss', 'public/css')
+    .webpackConfig({
+        module: {
+            rules: [
+                {
+                    test: /\.svg$/,
+                    use: [
+                        {
+                            loader: 'file-loader',
+                            options: {
+                                name: '[name].[hash:8].[ext]',
+                                outputPath: 'images/',
+                                publicPath: '/images/',
+                                esModule: false
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    })
+    .copyDirectory('resources/Img', 'public/images');
