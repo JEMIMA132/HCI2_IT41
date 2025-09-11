@@ -1,9 +1,11 @@
 import React from "react";
 import ReactDOM from "react-dom";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { AuthProvider } from "./context/AuthContext";
 import HomeMain from "./components/Homepage/HomeMain";
 import Login from "./components/LoginArea/Login";
 import Signup from "./components/LoginArea/Signup";
+import Profile from "./components/Profile/Profile";
 
 // Placeholder components for other routes
 const About = () => {
@@ -46,6 +48,7 @@ const AppRoutes = () => {
       <Route path="/contact" element={<Contact />} />
       <Route path="/login" element={<Login />} />
       <Route path="/signup" element={<Signup />} />
+      <Route path="/profile" element={<Profile />} />
       <Route path="*" element={<HomeMain />} />
     </Routes>
   );
@@ -53,9 +56,11 @@ const AppRoutes = () => {
 
 const AppRouter = () => {
   return (
-    <Router>
-      <AppRoutes />
-    </Router>
+    <AuthProvider>
+      <Router>
+        <AppRoutes />
+      </Router>
+    </AuthProvider>
   );
 };
 

@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
+import { useAuth } from '../../context/AuthContext';
 import Header from '../Headers/Header';
 import Footer from '../Footers/Footer';
 import pawshomeIcon from '../../../Img/pawshome.svg';
@@ -7,6 +8,9 @@ import pawshomeIcon from '../../../Img/pawshome.svg';
 const Signup = () => {
     const [showPassword, setShowPassword] = useState(false);
     const [showConfirmPassword, setShowConfirmPassword] = useState(false);
+    const [loading, setLoading] = useState(false);
+    const [error, setError] = useState('');
+    const [success, setSuccess] = useState('');
     const [formData, setFormData] = useState({
         firstName: '',
         middleName: '',
@@ -17,6 +21,9 @@ const Signup = () => {
         confirmPassword: ''
     });
 
+    const { signup } = useAuth();
+    const navigate = useNavigate();
+
     const handleInputChange = (e) => {
         const { name, value } = e.target;
         setFormData(prevState => ({
@@ -25,10 +32,42 @@ const Signup = () => {
         }));
     };
 
-    const handleSubmit = (e) => {
+    const handleSubmit = async (e) => {
         e.preventDefault();
-        // Handle signup logic here
-        console.log('Signup attempt:', formData);
+        setError('');
+        setSuccess('');
+        setLoading(true);
+
+        try {
+            const result = await signup(formData);
+            
+            if (result.success) {
+                setSuccess(result.message || 'Account created successfully! Redirecting to login...');
+                
+                // Reset form
+                setFormData({
+                    firstName: '',
+                    middleName: '',
+                    lastName: '',
+                    suffix: '',
+                    email: '',
+                    password: '',
+                    confirmPassword: ''
+                });
+                
+                // Redirect to login page after 2 seconds
+                setTimeout(() => {
+                    navigate('/login');
+                }, 2000);
+            } else {
+                setError(result.error || 'Signup failed. Please try again.');
+            }
+        } catch (error) {
+            setError('An unexpected error occurred. Please try again.');
+            console.error('Signup error:', error);
+        } finally {
+            setLoading(false);
+        }
     };
 
     const togglePasswordVisibility = () => {
@@ -55,54 +94,73 @@ const Signup = () => {
                     <p className="signup-subtitle">Create an Account</p>
                 </div>
 
+                {/* Error Message */}
+                {error && (
+                    <div className="error-message">
+                        <p>{error}</p>
+                    </div>
+                )}
+
+                {/* Success Message */}
+                {success && (
+                    <div className="success-message">
+                        <p>{success}</p>
+                    </div>
+                )}
+
                 {/* Signup Form */}
                 <form className="signup-form" onSubmit={handleSubmit}>
-                    <div className="form-group">
-                        <input
-                            type="text"
-                            name="firstName"
-                            placeholder="First Name"
-                            value={formData.firstName}
-                            onChange={handleInputChange}
-                            className="form-input"
-                            required
-                        />
+                    {/* First Name and Middle Name Row */}
+                    <div className="form-row">
+                        <div className="form-group half-width">
+                            <input
+                                type="text"
+                                name="firstName"
+                                placeholder="First Name"
+                                value={formData.firstName}
+                                onChange={handleInputChange}
+                                className="form-input"
+                                required
+                            />
+                        </div>
+                        <div className="form-group half-width">
+                            <input
+                                type="text"
+                                name="middleName"
+                                placeholder="Middle Name"
+                                value={formData.middleName}
+                                onChange={handleInputChange}
+                                className="form-input"
+                            />
+                        </div>
                     </div>
 
-                    <div className="form-group">
-                        <input
-                            type="text"
-                            name="middleName"
-                            placeholder="Middle Name"
-                            value={formData.middleName}
-                            onChange={handleInputChange}
-                            className="form-input"
-                        />
+                    {/* Last Name and Suffix Row */}
+                    <div className="form-row">
+                        <div className="form-group half-width">
+                            <input
+                                type="text"
+                                name="lastName"
+                                placeholder="Last Name"
+                                value={formData.lastName}
+                                onChange={handleInputChange}
+                                className="form-input"
+                                required
+                            />
+                        </div>
+                        <div className="form-group half-width">
+                            <input
+                                type="text"
+                                name="suffix"
+                                placeholder="Suffix (Jr., Sr., III, etc.)"
+                                value={formData.suffix}
+                                onChange={handleInputChange}
+                                className="form-input"
+                            />
+                        </div>
                     </div>
 
-                    <div className="form-group">
-                        <input
-                            type="text"
-                            name="lastName"
-                            placeholder="Last Name"
-                            value={formData.lastName}
-                            onChange={handleInputChange}
-                            className="form-input"
-                            required
-                        />
-                    </div>
-
-                    <div className="form-group">
-                        <input
-                            type="text"
-                            name="suffix"
-                            placeholder="Suffix (Jr., Sr., III, etc.)"
-                            value={formData.suffix}
-                            onChange={handleInputChange}
-                            className="form-input"
-                        />
-                    </div>
-
+                    {/* Email Field */}
                     <div className="form-group">
                         <input
                             type="email"
@@ -175,8 +233,8 @@ const Signup = () => {
                         </button>
                     </div>
 
-                    <button type="submit" className="signup-button">
-                        Sign Up
+                    <button type="submit" className="signup-button" disabled={loading}>
+                        {loading ? 'Creating Account...' : 'Sign Up'}
                     </button>
 
                     <div className="login-link">

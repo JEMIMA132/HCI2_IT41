@@ -1,15 +1,22 @@
 import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
+import { useAuth } from '../../context/AuthContext';
 import Header from '../Headers/Header';
 import Footer from '../Footers/Footer';
 import pawshomeIcon from '../../../Img/pawshome.svg';
 
 const Login = () => {
     const [showPassword, setShowPassword] = useState(false);
+    const [loading, setLoading] = useState(false);
+    const [error, setError] = useState('');
+    const [success, setSuccess] = useState('');
     const [formData, setFormData] = useState({
         email: '',
         password: ''
     });
+
+    const { login } = useAuth();
+    const navigate = useNavigate();
 
     const handleInputChange = (e) => {
         const { name, value } = e.target;
@@ -19,10 +26,26 @@ const Login = () => {
         }));
     };
 
-    const handleSubmit = (e) => {
+    const handleSubmit = async (e) => {
         e.preventDefault();
-        // Handle login logic here
-        console.log('Login attempt:', formData);
+        setError('');
+        setLoading(true);
+
+        try {
+            const result = await login(formData.email, formData.password);
+            
+            if (result.success) {
+                // Redirect to homepage after successful login
+                navigate('/');
+            } else {
+                setError(result.error || 'Login failed. Please check your credentials.');
+            }
+        } catch (error) {
+            setError('An unexpected error occurred. Please try again.');
+            console.error('Login error:', error);
+        } finally {
+            setLoading(false);
+        }
     };
 
     const togglePasswordVisibility = () => {
@@ -44,6 +67,20 @@ const Login = () => {
                     </h1>
                     <p className="login-subtitle">Login to Your Account</p>
                 </div>
+
+                {/* Error Message */}
+                {error && (
+                    <div className="error-message">
+                        <p>{error}</p>
+                    </div>
+                )}
+
+                {/* Success Message */}
+                {success && (
+                    <div className="success-message">
+                        <p>{success}</p>
+                    </div>
+                )}
 
                     {/* Login Form */}
                     <form className="login-form" onSubmit={handleSubmit}>
@@ -89,8 +126,8 @@ const Login = () => {
                                 </button>
                             </div>
 
-                            <button type="submit" className="login-button">
-                                Log In
+                            <button type="submit" className="login-button" disabled={loading}>
+                                {loading ? 'Logging In...' : 'Log In'}
                             </button>
 
                     <div className="signup-link">

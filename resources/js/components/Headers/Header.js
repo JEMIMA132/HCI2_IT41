@@ -1,12 +1,16 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ChevronDown, Menu, X } from 'lucide-react';
+import { ChevronDown, Menu, X, User, LogOut } from 'lucide-react';
+import { useAuth } from '../../context/AuthContext';
 import hciLogo from '../../../Img/hcilogo.svg';
 
 const Header = () => {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
     const [aboutDropdownOpen, setAboutDropdownOpen] = useState(false);
     const [adoptDropdownOpen, setAdoptDropdownOpen] = useState(false);
+    const [profileDropdownOpen, setProfileDropdownOpen] = useState(false);
+
+    const { user, logout, isAuthenticated } = useAuth();
 
     const toggleMenu = () => {
         setIsMenuOpen(!isMenuOpen);
@@ -20,11 +24,24 @@ const Header = () => {
     const toggleAdoptDropdown = () => {
         setAdoptDropdownOpen(!adoptDropdownOpen);
         setAboutDropdownOpen(false); // Close other dropdown
+        setProfileDropdownOpen(false);
+    };
+
+    const toggleProfileDropdown = () => {
+        setProfileDropdownOpen(!profileDropdownOpen);
+        setAboutDropdownOpen(false);
+        setAdoptDropdownOpen(false);
     };
 
     const closeAllDropdowns = () => {
         setAboutDropdownOpen(false);
         setAdoptDropdownOpen(false);
+        setProfileDropdownOpen(false);
+    };
+
+    const handleLogout = () => {
+        logout();
+        closeAllDropdowns();
     };
 
     return (
@@ -91,14 +108,43 @@ const Header = () => {
                     </ul>
                 </nav>
 
-                {/* Auth Buttons */}
+                {/* Auth Buttons or Profile */}
                 <div className="header-auth">
-                    <Link to="/login" className="auth-btn login-btn" onClick={closeAllDropdowns}>
-                        Login
-                    </Link>
-                    <Link to="/signup" className="auth-btn signup-btn" onClick={closeAllDropdowns}>
-                        Sign Up
-                    </Link>
+                    {isAuthenticated ? (
+                        <div className={`profile-dropdown ${profileDropdownOpen ? 'dropdown-open' : ''}`}>
+                            <button 
+                                className="profile-btn"
+                                onClick={toggleProfileDropdown}
+                                aria-expanded={profileDropdownOpen}
+                            >
+                                <User size={18} />
+                                <span className="profile-name">{user?.fullName || user?.firstName || 'User'}</span>
+                                <ChevronDown 
+                                    size={14} 
+                                    className={`dropdown-icon ${profileDropdownOpen ? 'rotated' : ''}`}
+                                />
+                            </button>
+                            <div className="profile-menu">
+                                <Link to="/profile" className="profile-menu-link" onClick={closeAllDropdowns}>
+                                    <User size={16} />
+                                    Profile
+                                </Link>
+                                <button className="profile-menu-link logout-btn" onClick={handleLogout}>
+                                    <LogOut size={16} />
+                                    Logout
+                                </button>
+                            </div>
+                        </div>
+                    ) : (
+                        <>
+                            <Link to="/login" className="auth-btn login-btn" onClick={closeAllDropdowns}>
+                                Login
+                            </Link>
+                            <Link to="/signup" className="auth-btn signup-btn" onClick={closeAllDropdowns}>
+                                Sign Up
+                            </Link>
+                        </>
+                    )}
                 </div>
 
                 {/* Mobile Menu Toggle */}
